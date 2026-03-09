@@ -96,7 +96,11 @@ SimPy-based lab simulation:
     
 -   Logs all events
     
+### `flu_data.csv`
 
+Data obtained from AGES: https://www.ages.at/mensch/krankheit/krankheitserreger-von-a-bis-z/grippe
+(March 2026)
+- Note: numbers indicate incidence per 100k; for the purpose of this training setup, numbers were adopted as absolute values.
 ----------
 
 ## ⚙️ Installation
